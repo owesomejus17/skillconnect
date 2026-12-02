@@ -191,8 +191,27 @@ See [docs/TEST_CASES.md](docs/TEST_CASES.md) for the full list and the manual fr
 
 ## Screenshots
 
-Add screenshots of the main screens in a `screenshots/` folder:
-Login, Register, Course List, Course Details, My Enrollments, Admin Dashboard, Add/Edit Course.
+### Login & Register
+
+| Login | Student Registration |
+|-------|----------------------|
+| ![Login](screenshots/01-login.png) | ![Register](screenshots/02-register.png) |
+
+### Student
+
+**Course List** – browse and search all available courses
+
+![Course List](screenshots/03-course-list.png)
+
+| Course Details | My Enrollments |
+|----------------|----------------|
+| ![Course Details](screenshots/04-course-details.png) | ![My Enrollments](screenshots/05-my-enrollments.png) |
+
+### Admin
+
+| Admin Dashboard | Add New Course |
+|-----------------|----------------|
+| ![Admin Dashboard](screenshots/06-admin-dashboard.png) | ![Add Course](screenshots/07-course-form.png) |
 
 ---
 
@@ -201,4 +220,3 @@ Login, Register, Course List, Course Details, My Enrollments, Admin Dashboard, A
 - Spring Cloud Gateway as a single entry point for all services
 - Pagination for the course list
 - Course images and ratings
-"# skillconnect" 
